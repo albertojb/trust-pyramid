@@ -39,11 +39,13 @@ Copy the `trust-pyramid/` folder to wherever your tool reads skills.
 | Tool | Location |
 |---|---|
 | Claude Code | `.claude/skills/` (project) or `~/.claude/skills/` (global) |
-| GitHub Copilot CLI | Your Copilot skills directory (`/skills list` to confirm) |
+| GitHub Copilot CLI | `~/.copilot/skills/` (on Windows `%USERPROFILE%\.copilot\skills\`), then `/skills reload` |
 | Zo Computer | `Skills/` |
 | Codex, Gemini CLI, Cursor, Windsurf, others | Paste `trust-pyramid/SKILL.md` into your rules, or add a line to AGENTS.md pointing to it |
 
 If your tool has no skills folder, or you are unsure where it reads them, use the paste option. Check your tool's docs for "skills" or "custom instructions".
+
+On Windows, run the bash check scripts with Git Bash and install ripgrep (`rg`).
 
 Then ask your agent: "Use the trust-pyramid skill. Run Audit mode on this repo." With smaller models, name one mode per request.
 
