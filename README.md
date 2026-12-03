@@ -30,6 +30,10 @@ Three modes:
 
 ## Install
 
+**One command** (needs Node, works with most agents): `npx skills add albertojb/trust-pyramid`
+
+Or copy by hand:
+
 Copy the `trust-pyramid/` folder to wherever your tool reads skills.
 
 | Tool | Location |
